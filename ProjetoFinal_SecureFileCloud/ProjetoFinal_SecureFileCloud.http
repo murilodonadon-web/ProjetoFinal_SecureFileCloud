@@ -1,0 +1,6 @@
+@ProjetoFinal_SecureFileCloud_HostAddress = http://localhost:5215
+
+GET {{ProjetoFinal_SecureFileCloud_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
